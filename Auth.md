@@ -32,8 +32,9 @@
 ```
 ## Notes
 - **Your username and password are never stored**
-- The server authenticate you, then, store your session cookies
-- Your token is the key of your session cookies, it's composed of a Token ID *[32 chars]*, an AES Key *[64 chars]* and a IV *[32 chars]*
+- The server authenticate you, then store your session cookies
+- **Your data is encrypted** using AES-256-CTR protocol
+- **Your token is the key** of your data, it's composed of a Token ID *[32 chars]*, an AES Key *[64 chars]* and a IV *[32 chars]*
 - Only the Token ID is stored on the server, **the AES Key and IV are never stored**
 
 # Revoke Auth Token
